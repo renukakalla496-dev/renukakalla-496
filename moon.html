@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img{
+            border-radius: 800px;
+            margin-left: 900px;
+        }
+        h1{
+            text-align: center;
+            color: deeppink;
+            text-decoration: double;text-shadow:1 1 1 0,2;text-shadow:2 2 2 0.4;text-shadow: 3 3 3 0.6;
+        }
+        nav{
+            text-align: right;
+        }
+        .firsthone{
+            text-align: center;
+            margin-bottom: 50px;
+            
+        }
+        
+
+
+   
+
+
+        body{margin: 0;
+            height: 100vh;
+            background: black;
+
+        }
+     .moon{
+        position: absolute;
+        width: 120px;
+        height:120px;
+        top:80px;
+        left: 70px;
+        border-radius: 50%;
+        background: radial-gradient(
+            circle at 30% 30% ,#fdfdfd,#cfcfcf
+        );
+        box-shadow: 0 0 40px rgb(255,255,200,0.5) ;
+        animation: glow 1s ease-in-out infinite alternate;
+     }
+     @keyframes glow{
+        from{
+            box-shadow: 0  0 20px 10px rgb(255,255,200,0.6);
+    
+        }
+        to{
+            box-shadow: 0 0 50px 20px rgb(255,255,200,0.6);
+        }
+     }
+
+     .star{
+        position: absolute;
+        width: 5px;
+        height: 5px;
+        background: white;
+        border-radius: 90%;
+        animation:glow2 5s infinite alternate ;
+            }
+     @keyframes glow2 {
+       from{ opacity: 0.2;
+        transform:scale(0.4);}
+        to{
+            opacity: 0.5;
+            transform: scale(1.2);
+        }
+
+     }
+     .seconddiv{
+        font-style: oblique;
+        color: blanchedalmond;
+        text-align: center;
+     }
+     .navbar{
+        text-align: center;
+     }
+
+     
+    </style>
+</head>
+<body>
+    <div class="moon"></div>
+    <div class="star" style="top:50px;
+    left:100px "></div>  
+    <div class="star" style="top:100px;
+    left:200px"></div>
+    <div class="star" style="top:150px;
+    left:300px"></div>
+    <div class="star" style="top:290px;
+    left:400px"></div>
+    <div class="star" style="top:250px;
+    left:500px"></div>
+    <div class="star" style="top:350px;
+    left:550px"></div>
+    <div class="star" style="top:400px;
+    left:600px"></div>
+    <div class="star" style="top:550px;
+    left:650px"></div>
+    <div class="star" style="top:670px;
+    right:850px"></div>
+    <div class="star" style="top:50px;
+    right:100px"></div>
+    <div class="star" style="top:100px;
+    right:200px"></div>
+    <div class="star" style="top:150px;
+    right:300px"></div>
+    <div class="star" style="top:290px;
+    right:400px"></div>
+    <div class="star" style="top:250px;
+    right:500px"></div>
+    <nav>
+    <a href="#about">About</a> |
+    <a href="#education">education</a> |
+    <a href="#skills">skills</a>|
+    <a href="#contact">contact</a>|
+    </nav>  
+    <h1><i>My Portfolio</h1></i>
+
+    <img src="images.jpg"/>
+    
+<div class="seconddiv"> 
+     <h5 class="firsthone">Hello,</h5>______________________
+    <h2>I am renuka</h2>
+    <h3>about me</h3>
+    <p>I like to learn html programme. Actually now, I learn html and python programme.i'm studing btech first year college of MRECW. </p>
+</div>
+
+<nav class="navbar">
+<button>developments</button>
+<button>projects</button>
+</nav>      
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
